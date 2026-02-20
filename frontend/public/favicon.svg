@@ -1,0 +1,19 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#0A0E27"/>
+  
+  <!-- Grid pattern -->
+  <path d="M0 8H32M0 16H32M0 24H32M8 0V32M16 0V32M24 0V32" stroke="#0066FF" stroke-width="0.5" opacity="0.2"/>
+  
+  <!-- Left bracket -->
+  <path d="M10 8H8V24H10" stroke="#0066FF" stroke-width="2" stroke-linecap="square"/>
+  
+  <!-- Right bracket -->
+  <path d="M22 8H24V24H22" stroke="#0066FF" stroke-width="2" stroke-linecap="square"/>
+  
+  <!-- PP letters in monospace style -->
+  <text x="16" y="20" font-family="monospace" font-size="10" font-weight="700" fill="#FFFEFB" text-anchor="middle">PP</text>
+  
+  <!-- Accent line -->
+  <rect x="8" y="26" width="16" height="2" fill="#FF6B35"/>
+</svg>
